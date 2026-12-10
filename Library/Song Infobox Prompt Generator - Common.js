@@ -54,9 +54,9 @@ FIELD-SPECIFIC INSTRUCTIONS
 * Genre: the song's most relevant genre, wikilinked. Use "Traditional pop" instead of "Pop" for pop music released before 1955 or by artists popular before 1955 (e.g. Frank Sinatra).
 * Length: If you can find it from a reliable source, use the Duration template, "{{Duration|m=MM|s=SS}}". Replace "MM" with 2-digit minutes (including leading zero) and "SS" with 2-digit seconds (including leading zero). If a reputable source displays a track duration for the specific recording represented by the infobox, populate the length field. Do not omit the field merely because the duration is absent from other sources. Do not leave the blank Duration template in the output if no value is found.
 * Label: Add a wikilink to the wikipedia aritcle of the record label that released the song. If it makes sense, use a shortened version of the record label name for the wikilink text (for example: "[[Capitol Records|Capitol]]" instead of "[[Capitol Records]]". If the record label doesn't have a wikipedia article, just add the record label's name with no wikilink.
-* Writer: If there was a single songwriter for songs with lyrics or there were multiple songwriters with no clear distinction between who wrote the lyrics and who composed the music, then add a wikilink to the wikipedia article of each songwriter. If any of the songwriters don't have a wikipedia article, just use their name with no wikilink. If there are multiple songwriters with a clear distinction between who wrote the lyrics and who composed the music, then leave writer blank. Never populate the writer if there is a lyricist and composer. If a writer is the same as the artist, do not add a wikilink.
-* Composer: If there are multiple songwriters with a clear distinction between who wrote the lyrics and who composed the music, then add a wikilink to the wikipedia article of the composer of the music. For instrumentals, populate the composer field and leave writer and lyricist blank. If any of the composers don't have a wikipedia article, just use their name with no wikilink. Never populate the composer if there is a writer, per previously defined criteria.
-* Lyricist: If there are multiple songwriters with a clear distinction between who wrote the lyrics and who composed the music, then add a wikilink to the wikipedia article of the writer of the lyrics. If any of the lyricists don't have a wikipedia article, just use their name with no wikilink. Never populate the lyricist if there is a writer, per previously defined criteria.
+* Songwriter: If there was a single songwriter for songs with lyrics or there were multiple songwriters with no clear distinction between who wrote the lyrics and who composed the music, then add a wikilink to the wikipedia article of each songwriter. If any of the songwriters don't have a wikipedia article, just use their name with no wikilink. If there are multiple songwriters with a clear distinction between who wrote the lyrics and who composed the music, then leave songwriter blank. Never populate the songwriter if there is a lyricist and composer. If a songwriter is the same as the artist, do not add a wikilink.
+* Composer: If there are multiple songwriters with a clear distinction between who wrote the lyrics and who composed the music, then add a wikilink to the wikipedia article of the composer of the music. For instrumentals, populate the composer field and leave songwriter and lyricist blank. If any of the composers don't have a wikipedia article, just use their name with no wikilink. Never populate the composer if there is a songwriter, per previously defined criteria.
+* Lyricist: If there are multiple songwriters with a clear distinction between who wrote the lyrics and who composed the music, then add a wikilink to the wikipedia article of the songwriter of the lyrics. If any of the lyricists don't have a wikipedia article, just use their name with no wikilink. Never populate the lyricist if there is a songwriter, per previously defined criteria.
 * Producer: Add a wikilink to the wikipedia article of the producer or producers of the song. If any of the producers don't have a wikipedia article, just use their name with no wikilink. If the producer is not known, leave it blank.`;
 
 const SONG_INFOBOX_TEMPLATE = `--------------------------------------------------------------------
@@ -72,9 +72,9 @@ TEMPLATE
 | artist        = 
 | album         = 
 | language      = 
-| English_title = 
-| B-side        = 
-| A-side        = 
+| english_title = 
+| b-side        = 
+| a-side        = 
 | written       = 
 | published     = 
 | released      = {{Start date|YYYY|MM|DD}}
@@ -84,7 +84,7 @@ TEMPLATE
 | genre         = 
 | length        = {{Duration|m=MM|s=SS}}
 | label         = 
-| writer        = 
+| songwriter    = 
 | composer      = 
 | lyricist      = 
 | producer      = 
